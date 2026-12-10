@@ -6,7 +6,8 @@
 npm run dev      # разработка
 npm test         # тесты
 npm run build    # сборка
-npm run deploy   # сборка и деплой
+npm run preview  # проверка сборки локально
+npm run deploy   # сборка и деплой (первый раз: npx cf auth login)
 ```
 
 Фильтры описаны в `src/lib/filters.ts`.
