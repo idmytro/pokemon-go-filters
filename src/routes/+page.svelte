@@ -19,7 +19,6 @@
 	<title>Фильтры Pokemon Go</title>
 </svelte:head>
 
-<main>
 	<h1>Фильтры Pokemon Go</h1>
 
 	<div onchange={() => (status = '')}>
@@ -50,21 +49,8 @@
 			<span role="status">{status}</span>
 		</div>
 	</div>
-</main>
 
 <style>
-	:global(:root) {
-		color-scheme: light dark;
-	}
-	:global(body) {
-		margin: 0;
-		font-family: system-ui, sans-serif;
-	}
-	main {
-		max-width: 32rem;
-		margin: 0 auto;
-		padding: 1rem;
-	}
 	fieldset {
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
@@ -93,9 +79,5 @@
 		align-items: center;
 		gap: 0.5rem;
 		margin-top: 0.5rem;
-	}
-	button {
-		padding: 0.5rem 1rem;
-		font: inherit;
 	}
 </style>
