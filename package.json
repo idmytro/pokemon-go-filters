@@ -15,7 +15,8 @@
 		"check": "cf workers types && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"test": "node --test",
-		"deploy": "cf deploy"
+		"deploy": "cf deploy",
+		"dev:remote": "vite dev --mode remote"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-cloudflare": "10.0.0",
